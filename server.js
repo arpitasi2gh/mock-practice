@@ -5,7 +5,7 @@ import pg from "pg";
 const app = express();
 
 // TODO 1: these three values are hardcoded. Read them from environment variables.
-const port = process.env.PORT || 5000;
+const port = process.env.PORT;
 const pool = new pg.Pool({
   connectionString: process.env.DATABASE_URL,
 });
